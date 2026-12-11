@@ -3,7 +3,7 @@ layout: project
 title: Boeing 737 MAX MCAS Ethics Analysis
 description: Engineering ethics case study using the Luegenbiehl framework, Steps 9 and 10
 technologies: [Engineering Ethics, Case Study Analysis]
-image: /assets/images/function-graph.png
+image: /assets/images/k64111-33-3254186177.jpeg
 ---
 For my engineering ethics class, I analyzed the Boeing 737 MAX MCAS failures using the Luegenbiehl framework. This page covers the last two steps: the practical constraints that could excuse the engineers from the ideal ethical response, and the changes that could have prevented the problems in the first place.
 
